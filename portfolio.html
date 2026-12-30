@@ -1,326 +1,341 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sowmithra M | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sowmithra M | Portfolio</title>
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
 
-body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: #f4f7fb;
-    color: #263746;
-    line-height: 1.7;
-}
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
 
-header {
-    background: #203a53;
-    color: white;
-    padding: 65px 20px;
-    text-align: center;
-}
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: #111827;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
 
-.profile-img {
-    width: 155px;
-    height: 175px;
-    object-fit: cover;
-    border-radius: 15px;
-    border: 4px solid white;
-    margin-bottom: 18px;
-}
+        .logo {
+            color: #38bdf8;
+            font-size: 24px;
+            font-weight: bold;
+        }
 
-header h1 {
-    font-size: 38px;
-    letter-spacing: 2px;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
 
-header p {
-    color: #d8e5ef;
-    font-size: 16px;
-}
+        nav a:hover {
+            color: #38bdf8;
+        }
 
-nav {
-    background: white;
-    padding: 15px;
-    text-align: center;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    box-shadow: 0 2px 8px #0001;
-}
+        section {
+            padding: 75px 10%;
+        }
 
-nav a {
-    text-decoration: none;
-    color: #203a53;
-    font-weight: 600;
-    margin: 0 12px;
-    font-size: 14px;
-}
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(135deg, #0b1120, #172554);
+        }
 
-nav a:hover {
-    color: #5b91b5;
-}
+        .hero-content {
+            max-width: 750px;
+        }
 
-.container {
-    max-width: 1050px;
-    margin: auto;
-    padding: 25px 20px;
-}
+        .hero h1 {
+            font-size: 48px;
+            color: white;
+            margin-bottom: 12px;
+        }
 
-section {
-    background: white;
-    margin: 25px 0;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #203a5310;
-}
+        .hero h2 {
+            color: #38bdf8;
+            font-size: 25px;
+            margin-bottom: 18px;
+        }
 
-h2 {
-    color: #203a53;
-    border-bottom: 3px solid #dce8f0;
-    padding-bottom: 10px;
-    margin-bottom: 20px;
-}
+        .hero p {
+            color: #cbd5e1;
+            margin-bottom: 25px;
+        }
 
-h3 {
-    color: #315a78;
-    margin-bottom: 8px;
-}
+        .btn {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 6px;
+            text-decoration: none;
+            margin: 5px;
+        }
 
-.project-grid, .education-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-}
+        .btn:hover {
+            background: #0369a1;
+        }
 
-.card {
-    background: #f7fafc;
-    border: 1px solid #dce5ec;
-    border-radius: 10px;
-    padding: 20px;
-}
+        .section-title {
+            text-align: center;
+            color: #38bdf8;
+            font-size: 32px;
+            margin-bottom: 35px;
+        }
 
-.card:hover {
-    transform: translateY(-3px);
-    transition: 0.3s;
-    box-shadow: 0 5px 15px #203a5315;
-}
+        .about {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+            color: #cbd5e1;
+        }
 
-.skills {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
+        .education-card,
+        .project-card,
+        .certificate-card,
+        .skill-card {
+            background: #172033;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #263449;
+        }
 
-.skills span {
-    background: #e7f0f7;
-    color: #203a53;
-    padding: 9px 16px;
-    border-radius: 25px;
-    font-weight: 600;
-    font-size: 14px;
-}
+        .education-card {
+            max-width: 750px;
+            margin: auto;
+        }
 
-ul {
-    padding-left: 22px;
-}
+        .education-card h3,
+        .project-card h3,
+        .certificate-card h3 {
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
 
-.contact a {
-    color: #315a78;
-    text-decoration: none;
-}
+        .skills-container,
+        .projects-container,
+        .certificates-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
 
-footer {
-    background: #203a53;
-    color: white;
-    text-align: center;
-    padding: 22px;
-    margin-top: 30px;
-}
+        .skill-card {
+            text-align: center;
+            font-weight: bold;
+            transition: 0.3s;
+        }
 
-@media(max-width: 650px) {
-    header h1 {
-        font-size: 28px;
-    }
+        .skill-card:hover,
+        .project-card:hover,
+        .certificate-card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
 
-    nav a {
-        display: inline-block;
-        margin: 5px 7px;
-    }
+        .project-card p,
+        .certificate-card p {
+            color: #cbd5e1;
+            margin-top: 8px;
+        }
 
-    .project-grid, .education-grid {
-        grid-template-columns: 1fr;
-    }
+        .contact {
+            text-align: center;
+            background: #111827;
+        }
 
-    section {
-        padding: 22px;
-    }
-}
-</style>
+        .contact p {
+            margin: 12px 0;
+            color: #cbd5e1;
+        }
+
+        .contact a {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #080d18;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .hero h1 {
+                font-size: 35px;
+            }
+
+            .hero h2 {
+                font-size: 20px;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<!-- HOME -->
-<header id="home">
-    <img src="profile.jpg" alt="Sowmithra M" class="profile-img">
+<header>
+    <div class="logo">Sowmithra M</div>
 
-    <h1>SOWMITHRA M</h1>
-
-    <p>Electronics and Communication Engineering Student</p>
-    <p>KPR Institute of Engineering and Technology</p>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<!-- NAVIGATION -->
-<nav>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
-</nav>
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Hello, I'm Sowmithra M</h1>
+        <h2>Electronics and Communication Engineering Student</h2>
 
-<div class="container">
+        <p>
+            An enthusiastic engineering student interested in technology,
+            programming, electronics, and innovative project development.
+            I enjoy learning new skills and turning ideas into practical solutions.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Projects</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+</section>
 
 <!-- ABOUT -->
 <section id="about">
-    <h2>About Me</h2>
+    <h2 class="section-title">About Me</h2>
 
-    <p>
-        I am Sowmithra M, a first-year Electronics and
-        Communication Engineering student at KPR Institute
-        of Engineering and Technology, Coimbatore.
+    <div class="about">
+        <p>
+            I am Sowmithra M, a first-year Electronics and Communication
+            Engineering student at KPR Institute of Engineering and Technology,
+            Coimbatore.
 
-        I have a strong interest in programming, electronics,
-        embedded systems and emerging technologies.
-        I enjoy developing practical projects, exploring
-        innovative ideas and continuously improving my
-        technical knowledge.
-    </p>
+            I am passionate about programming, electronics, embedded systems,
+            and emerging technologies. I enjoy participating in technical
+            activities, workshops, and project development.
 
-    <br>
-
-    <h3>Career Objective</h3>
-
-    <p>
-        To enhance my technical knowledge and practical
-        abilities through continuous learning, project
-        development and teamwork, while contributing
-        innovative solutions to real-world challenges.
-    </p>
+            My goal is to continuously improve my technical knowledge,
+            problem-solving abilities, and professional skills.
+        </p>
+    </div>
 </section>
 
 <!-- EDUCATION -->
 <section id="education">
-    <h2>Educational Qualifications</h2>
+    <h2 class="section-title">Education</h2>
 
-    <div class="education-grid">
+    <div class="education-card">
+        <h3>B.E. Electronics and Communication Engineering</h3>
+        <p>KPR Institute of Engineering and Technology, Coimbatore</p>
+        <p>Academic Year: 2026–2027</p>
+        <p>First Year – Semester 1 Completed</p>
 
-        <div class="card">
-            <h3>B.E. Electronics and Communication Engineering</h3>
-            <p>KPR Institute of Engineering and Technology</p>
-            <p>First Year | Semester 1 Completed</p>
-            <p>Academic Year: 2026–2027</p>
-        </div>
+        <br>
 
-        <div class="card">
-            <h3>Higher Secondary Education</h3>
-            <p>SRV Girls Higher Secondary School</p>
-            <p>Academic Year: 2025–2026</p>
-            <p><b>Percentage: 94.17%</b></p>
-        </div>
-
+        <h3>Higher Secondary Education</h3>
+        <p>SRV Girls Higher Secondary School</p>
+        <p>Academic Year: 2025–2026</p>
+        <p>Percentage: 94.17%</p>
     </div>
 </section>
 
 <!-- SKILLS -->
 <section id="skills">
-    <h2>Technical Skills</h2>
+    <h2 class="section-title">My Skills</h2>
 
-    <div class="skills">
-        <span>C Programming</span>
-        <span>C++</span>
-        <span>Java</span>
-        <span>Python</span>
-    </div>
-
-    <br>
-
-    <h2>Soft Skills</h2>
-
-    <div class="skills">
-        <span>Communication</span>
-        <span>Teamwork</span>
-        <span>Problem Solving</span>
-    </div>
-
-    <br>
-
-    <h2>Areas of Interest</h2>
-
-    <div class="skills">
-        <span>Electronics</span>
-        <span>Embedded Systems</span>
-        <span>Internet of Things</span>
-        <span>Smart Automation</span>
+    <div class="skills-container">
+        <div class="skill-card">C Programming</div>
+        <div class="skill-card">C++</div>
+        <div class="skill-card">Java</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">Communication</div>
+        <div class="skill-card">Teamwork</div>
+        <div class="skill-card">Problem Solving</div>
+        <div class="skill-card">Creative Thinking</div>
     </div>
 </section>
 
 <!-- PROJECTS -->
 <section id="projects">
-    <h2>My Projects</h2>
+    <h2 class="section-title">My Projects</h2>
 
-    <div class="project-grid">
+    <div class="projects-container">
 
-        <div class="card">
-            <h3>01. PCB Defect Detection</h3>
+        <div class="project-card">
+            <h3>Obstacle Detecting Smart Robot Car</h3>
             <p>
-                A project focused on identifying defects in
-                printed circuit boards to support inspection
-                and improve electronic circuit quality.
-                This project was presented during a
-                24-hour hackathon.
+                Developed a smart robot car concept that detects obstacles
+                and helps avoid collisions using obstacle detection technology.
             </p>
         </div>
 
-        <div class="card">
-            <h3>02. Obstacle Detecting Smart Robot Car</h3>
+        <div class="project-card">
+            <h3>Room 360</h3>
             <p>
-                A smart robotic car designed to detect
-                obstacles in its surroundings and support
-                collision avoidance. It demonstrates the
-                application of sensors in robotics and
-                automation.
+                A smart room monitoring project designed to monitor current,
+                voltage, Hall voltage, smoke, and motion detection.
             </p>
         </div>
 
-        <div class="card">
-            <h3>03. Room 360 – Smart Monitoring System</h3>
+        <div class="project-card">
+            <h3>PostureGuard</h3>
             <p>
-                A smart room monitoring project that
-                incorporates current and voltage monitoring,
-                Hall voltage measurement, smoke detection
-                and motion detection to improve room
-                monitoring and safety awareness.
+                An Ergonomic Smart Assist Band concept focused on posture
+                awareness and encouraging better sitting habits.
             </p>
         </div>
 
-        <div class="card">
-            <h3>04. PostureGuard – Ergonomic Smart Assist Band</h3>
+        <div class="project-card">
+            <h3>PCB Defect Detection</h3>
             <p>
-                A smart assist-band concept focused on
-                posture awareness. It aims to identify
-                incorrect posture and encourage healthier
-                sitting and working positions through
-                smart monitoring.
+                Participated in a 24-hour hackathon and worked on a project
+                focused on detecting defects in printed circuit boards.
             </p>
         </div>
 
@@ -329,70 +344,76 @@ footer {
 
 <!-- CERTIFICATIONS -->
 <section id="certifications">
-    <h2>Certifications, Workshops & Webinars</h2>
+    <h2 class="section-title">Certifications & Activities</h2>
 
-    <div class="skills">
-        <span>MATLAB Onramp</span>
-        <span>MATLAB Machine Learning</span>
-        <span>GITRONIX GitHub Workshop</span>
-        <span>EC-Council Workshop</span>
-        <span>Taiwan Educare Webinar</span>
-        <span>IBM</span>
-        <span>NSS Cell</span>
-        <span>AWS</span>
-        <span>Cisco</span>
-        <span>Introduction to IoT and Digital Transformation</span>
-        <span>Gemini</span>
-    </div>
-</section>
+    <div class="certificates-container">
 
-<!-- ACHIEVEMENTS -->
-<section id="achievements">
-    <h2>Achievements & Participation</h2>
+        <div class="certificate-card">
+            <h3>MATLAB Onramp</h3>
+            <p>MATLAB learning program.</p>
+        </div>
 
-    <div class="card">
-        <h3>24-Hour Hackathon</h3>
+        <div class="certificate-card">
+            <h3>MATLAB Machine Learning</h3>
+            <p>Learning about machine learning using MATLAB.</p>
+        </div>
 
-        <p>
-            Participated in a 24-hour hackathon with the
-            project titled PCB Defect Detection.
-            This experience provided an opportunity to
-            explore problem-solving and collaborative
-            project development.
-        </p>
+        <div class="certificate-card">
+            <h3>Introduction to IoT and Digital Transformation</h3>
+            <p>Technical learning and knowledge development.</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>24-Hour Hackathon</h3>
+            <p>Participated in a hackathon with the PCB Defect Detection project.</p>
+        </div>
+
+        <div class="certificate-card">
+            <h3>Technical Webinars & Workshops</h3>
+            <p>
+                Participated in learning activities associated with
+                Taiwan Educare, IBM, NSS Cell, AWS, Cisco, and Gemini.
+            </p>
+        </div>
+
     </div>
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="contact">
-    <h2>Contact Me</h2>
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
 
-    <p><b>Name:</b> Sowmithra M</p>
-
-    <p><b>Mobile:</b>
-        <a href="tel:9342520545">9342520545</a>
-    </p>
-
-    <p><b>Personal Email:</b>
+    <p>Email:
         <a href="mailto:sowmim2008@gmail.com">
             sowmim2008@gmail.com
         </a>
     </p>
 
-    <p><b>College Email:</b>
+    <p>College Email:
         <a href="mailto:26ec319@kpriet.ac.in">
             26ec319@kpriet.ac.in
         </a>
     </p>
 
-    <p><b>Location:</b> Coimbatore, Tamil Nadu</p>
+    <p>Phone:
+        <a href="tel:9342520545">9342520545</a>
+    </p>
+
+    <p>Location: Coimbatore, Tamil Nadu</p>
+
+    <!-- Replace YOUR_GITHUB_USERNAME with your GitHub username -->
+    <p>
+        GitHub:
+        <a href="https://github.com/YOUR_GITHUB_USERNAME"
+           target="_blank">
+            Visit My GitHub
+        </a>
+    </p>
 </section>
 
-</div>
-
 <footer>
-    <p>© 2026 Sowmithra M | Student Portfolio</p>
-    <p>Designed with passion for technology and innovation.</p>
+    <p>© 2026 Sowmithra M | Personal Portfolio</p>
+    <p>Designed and Developed by Sowmithra M</p>
 </footer>
 
 </body>
